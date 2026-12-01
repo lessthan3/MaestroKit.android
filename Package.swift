@@ -19,8 +19,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "coreKit",
-            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/coreKit-4.0.42.643/coreKit-4.0.42.643.zip",
-            checksum: "c2b15c664c7dab6c025f9bf6ac6eb7fd7a2235841c9cc0077ca305cbe2832e28"
+            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/coreKit-4.0.42.646/coreKit-4.0.42.646.zip",
+            checksum: "d9a97ae0e81199d8d435179c2341736b3b711b8f403ffc7ab8ab9c99486b7d6a"
         ),
         .binaryTarget(
             name: "espnKit",

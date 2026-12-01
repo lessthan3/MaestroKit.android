@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "foxKit",
-            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/foxKit-4.0.42.647/foxKit-4.0.42.647.zip",
-            checksum: "da6d75153dac55ae2356ace1dc35959e0c12164e2c436d434d18b04cd70e8b38"
+            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/foxKit-4.0.42.649/foxKit-4.0.42.649.zip",
+            checksum: "f0e09c39073748fbbf4bb77b5ba2c4c84552cd615e2924307888597115694223"
         ),
         .binaryTarget(
             name: "paramountKit",

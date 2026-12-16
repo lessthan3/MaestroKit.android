@@ -24,8 +24,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "espnKit",
-            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/espnKit-4.0.42.322/espnKit-4.0.42.322.zip",
-            checksum: "f13a026e57c3a4527879834bacfb111d11e2d96ac4f831601df3caac033a4202"
+            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/espnKit-4.0.42.326/espnKit-4.0.42.326.zip",
+            checksum: "2dcc73e2ca0fc22146ed672dc9121f218e3c09ef80e81b953edb487dfe131ffa"
         ),
         .binaryTarget(
             name: "foxKit",

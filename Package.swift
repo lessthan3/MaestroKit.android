@@ -34,8 +34,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "paramountKit",
-            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/paramountKit-4.0.42.668/paramountKit-4.0.42.668.zip",
-            checksum: "450b2224c70a4d0a48cc308c6cba088a6d9396516c4e7fa646fdd6ed6df795ad"
+            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/paramountKit-4.0.42.669/paramountKit-4.0.42.669.zip",
+            checksum: "6243d5dce189dc350fa0605ed3446dc961e115112b0ab701554bf43011a17c27"
         ),
     ]
 )

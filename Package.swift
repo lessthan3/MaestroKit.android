@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "allKit",
-            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/allKit-4.0.42.708/allKit-4.0.42.708.zip",
-            checksum: "3f7673fff322a25f91d96e186da64279ead756da86a96522cf55847c8b426361"
+            url: "https://github.com/lessthan3/MaestroKit.android/releases/download/allKit-4.0.42.709/allKit-4.0.42.709.zip",
+            checksum: "b2f55da793816121245bde1bbeab3d2b8dac5b4af26f8e43ef7da0c1cf3a6c00"
         ),
         .binaryTarget(
             name: "coreKit",
